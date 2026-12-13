@@ -11,6 +11,10 @@
 
 [[Feature]Shared Codebase with other FM (BST.FM.lib)](https://github.com/BugeStudioTeam/Buge-Files/issues/50)
 
+[[Feature(s)] Some small improvements](https://github.com/BugeStudioTeam/Buge-Files/issues/36)
+
+[[Feature]Second folder view and slider](https://github.com/BugeStudioTeam/Buge-Files/issues/41)
+
 [[ui]Fade in of 'Check for updates](https://github.com/BugeStudioTeam/Buge-Files/issues/60)
 
 
