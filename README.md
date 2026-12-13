@@ -1,2 +1,1 @@
-# Buge-Files_to-do
-Buge Files is a modern Android file manager built with Material Design 3 Expressive.
+[[Bug]: SMB connection times out on Android 17 (missing ACCESS_LOCAL_NETWORK)](https://github.com/BugeStudioTeam/Buge-Files/issues/63)
